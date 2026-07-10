@@ -1,0 +1,112 @@
+.book-modal__overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 24px;
+}
+
+.book-modal {
+  position: relative;
+  background-color: var(--color-primary);
+  border: 1px solid rgba(168, 100, 168, 0.35);
+  border-radius: 12px;
+  padding: 40px;
+  width: 100%;
+  max-width: 480px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.book-modal__close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 28px;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+.book-modal__close:hover {
+  color: var(--color-white);
+}
+
+.book-modal__title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--color-white);
+  margin-bottom: 8px;
+}
+
+.book-modal__subtitle {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 28px;
+}
+
+.book-modal__form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.book-modal__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.book-modal__field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.book-modal__field input,
+.book-modal__field select,
+.book-modal__field textarea {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background-color: rgba(255, 255, 255, 0.06);
+  color: var(--color-white);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.book-modal__field input:focus,
+.book-modal__field select:focus,
+.book-modal__field textarea:focus {
+  border-color: var(--color-secondary);
+}
+
+.book-modal__field select option {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+}
+
+.book-modal__field textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.book-modal__submit {
+  margin-top: 8px;
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 24px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease;
+}
+
+.book-modal__submit:hover {
+  background-color: #b875b8;
+}

@@ -1,0 +1,62 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-primary: #252525;
+  --color-secondary: #a864a8;
+  --color-light-gray: #e0e0e0;
+  --color-white: #ffffff;
+  --font-family: 'Inter', sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-white);
+  background-color: var(--color-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.btn-book {
+  background-color: var(--color-secondary);
+  color: var(--color-white);
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 32px;
+  border-radius: 999px;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-book:hover {
+  background-color: #b875b8;
+  transform: translateY(-1px);
+}
